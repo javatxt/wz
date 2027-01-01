@@ -1,6 +1,10 @@
 {
   "name": "xyg-react",
   "private": true,
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=22.13"
+  },
   "version": "1.0.0",
   "type": "module",
   "scripts": {
