@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+  <title>闲云阁 · 首页</title>
+  <meta name="description" content="悠闲自在尽在闲云阁 —— 柚茶的小型服务器，不定时更新。服务器地址 nyj.cc.cd，进服版本 1.12-26.2，推荐 26.2。" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="preload" href="./bg.webp" as="image" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('xyg-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
