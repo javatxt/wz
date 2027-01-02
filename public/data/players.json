@@ -1,12 +1,32 @@
 {
-  "updatedAt": 1798844078582,
+  "updatedAt": 1798859550361,
   "demo": false,
-  "players": {},
+  "players": {
+    "baiTeacher": {
+      "totalMs": 600000,
+      "days": {
+        "2027-01-02": 600000
+      },
+      "firstSeen": 1798859550361,
+      "lastSeen": 1798859550361
+    },
+    "HoneyTeaCakes09": {
+      "totalMs": 600000,
+      "days": {
+        "2027-01-02": 600000
+      },
+      "firstSeen": 1798859550361,
+      "lastSeen": 1798859550361
+    }
+  },
   "lastSample": {
-    "t": 1798844078582,
-    "online": 0,
+    "t": 1798859550361,
+    "online": 2,
     "max": 69,
-    "names": [],
-    "source": "api.mc-status.com"
+    "names": [
+      "baiTeacher",
+      "HoneyTeaCakes09"
+    ],
+    "source": "mcstatus.io"
   }
 }
