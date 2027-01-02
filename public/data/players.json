@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798859550361,
+  "updatedAt": 1798886055157,
   "demo": false,
   "players": {
     "baiTeacher": {
@@ -20,13 +20,10 @@
     }
   },
   "lastSample": {
-    "t": 1798859550361,
-    "online": 2,
+    "t": 1798886055157,
+    "online": 0,
     "max": 69,
-    "names": [
-      "baiTeacher",
-      "HoneyTeaCakes09"
-    ],
-    "source": "mcstatus.io"
+    "names": [],
+    "source": "api.mc-status.com"
   }
 }
